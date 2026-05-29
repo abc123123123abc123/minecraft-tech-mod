@@ -1,0 +1,19 @@
+{
+  "parent": "techmod:prospector_tool",
+  "display": {
+    "icon": { "id": "techmod:ore_washer" },
+    "title": { "translate": "advancements.techmod.first_wash.title" },
+    "description": { "translate": "advancements.techmod.first_wash.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_washer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["techmod:ore_washer"] }]
+      }
+    }
+  }
+}

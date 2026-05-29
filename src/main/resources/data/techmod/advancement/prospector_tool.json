@@ -1,0 +1,19 @@
+{
+  "parent": "techmod:impure_crush",
+  "display": {
+    "icon": { "id": "techmod:prospector_pick" },
+    "title": { "translate": "advancements.techmod.prospector_tool.title" },
+    "description": { "translate": "advancements.techmod.prospector_tool.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_pick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["techmod:prospector_pick"] }]
+      }
+    }
+  }
+}

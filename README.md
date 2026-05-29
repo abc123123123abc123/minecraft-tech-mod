@@ -1,50 +1,42 @@
 # Minecraft Tech Mod
 
-Forge mod for **Minecraft 1.21** (Forge `51.0.33`).
+Forge mod for **Minecraft 1.21** — gradual computer-history progression starting with realistic ore metallurgy (v0.1).
 
 ## Requirements
 
-- **Java 21** (64-bit JDK). Minecraft 1.21 / Forge 51.x do not work with Java 17 or 8.
+- **Java 21** (64-bit JDK)
 
 ```bash
-source scripts/use-java21.sh   # or: export JAVA_HOME=/path/to/jdk-21
+source scripts/use-java21.sh
 ```
 
-## Quick start
+## v0.1 gameplay loop
+
+1. **Find tin ore** in the overworld (stone + deepslate).
+2. **Mine** with any pick → **Crushed Tin** (low **purity**) + **Gangue** waste.
+3. Craft a **Prospector's Pick** for much higher purity when mining.
+4. **Stamp Mill** — crush ore blocks, raw tin, or improve crushed purity.
+5. **Ore Washer** — add **water** (right-click with water bucket), wash crushed tin → higher purity + gangue.
+6. **Crucible** — melt crushed tin into **molten tin** (mB); yield scales with purity.
+   - Metal **auto-pours** into a **Casting Basin** placed **below or beside** the crucible.
+   - Or use an **empty bucket** on the crucible to fill a **Molten Tin Bucket** (1000 mB).
+7. **Casting Basin** — needs **≥144 mB** molten tin and a **Plate Mold** in the mold slot, then casts a **Tin Ingot**.
+   - Pour in with a molten tin bucket, or let the crucible feed it automatically.
+
+Purity is shown on crushed tin tooltips. Higher purity = more metal when melting.
+
+## Commands
 
 ```bash
-./gradlew build      # mod JAR in build/libs/
-./gradlew runClient  # dev client (includes JEI — see below)
-./gradlew runServer
+./gradlew build
+./gradlew runClient   # includes JEI
 ```
 
-Output mod JAR: `build/libs/techmod-1.0.0.jar` (JEI is **not** bundled in this JAR).
+## Texture credits
 
-## JEI in development
-
-[Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei) is added via Gradle so it loads when you use `runClient` or `runServer`:
-
-- `compileOnly` → `jei-1.21-forge-api` (for optional JEI integration code)
-- `runtimeOnly` → `jei-1.21-forge` (full mod in the dev game)
-
-Version is set in `gradle.properties` as `jei_version`. In-game, press the default JEI key (often `R` or `U` depending on binding) to browse recipes.
-
-To add JEI recipes/categories from your mod later, depend on the API artifact and implement JEI plugin interfaces — see the [JEI wiki](https://github.com/mezz/JustEnoughItems/wiki).
-
-## Project layout
-
-| Path | Purpose |
-|------|---------|
-| `src/main/java/com/logan/techmod/` | Mod code (`TechMod` entry point) |
-| `src/main/resources/META-INF/mods.toml` | Mod metadata |
-| `gradle.properties` | Minecraft, Forge, JEI versions |
-
-## IDE setup
-
-1. Open as a Gradle project; use **JDK 21**.
-2. `./gradlew genIntellijRuns` (IntelliJ) or `genEclipseRuns` / `getVSCodeRuns`.
+See [CREDITS_TEXTURES.md](CREDITS_TEXTURES.md).
 
 ## Docs
 
-- [Forge getting started](https://docs.minecraftforge.net/en/1.21.x/gettingstarted/)
-- [JEI Gradle setup](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-for-Minecraft-1.21-for-NeoForge,-Forge,-or-Fabric%5D)
+- [Forge 1.21](https://docs.minecraftforge.net/en/1.21.x/gettingstarted/)
+- [JEI](https://github.com/mezz/JustEnoughItems/wiki)

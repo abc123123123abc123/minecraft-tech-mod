@@ -1,0 +1,19 @@
+{
+  "parent": "techmod:first_wash",
+  "display": {
+    "icon": { "id": "techmod:tin_ingot" },
+    "title": { "translate": "advancements.techmod.first_cast.title" },
+    "description": { "translate": "advancements.techmod.first_cast.description" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["techmod:tin_ingot"] }]
+      }
+    }
+  }
+}

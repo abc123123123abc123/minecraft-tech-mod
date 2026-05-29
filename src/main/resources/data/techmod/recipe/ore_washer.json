@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["WBW", "ICI", "IRI"],
+  "key": {
+    "W": { "item": "minecraft:water_bucket" },
+    "B": { "item": "minecraft:iron_bars" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:cauldron" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": { "id": "techmod:ore_washer", "count": 1 }
+}

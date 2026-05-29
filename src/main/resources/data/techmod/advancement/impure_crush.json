@@ -1,0 +1,19 @@
+{
+  "parent": "techmod:root",
+  "display": {
+    "icon": { "id": "techmod:crushed_tin" },
+    "title": { "translate": "advancements.techmod.impure_crush.title" },
+    "description": { "translate": "advancements.techmod.impure_crush.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_crushed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["techmod:crushed_tin"] }]
+      }
+    }
+  }
+}
