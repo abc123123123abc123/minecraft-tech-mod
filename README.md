@@ -38,5 +38,6 @@ See [CREDITS_TEXTURES.md](CREDITS_TEXTURES.md).
 
 ## Docs
 
+- [Design Bible](docs/DESIGN_BIBLE.md) — full mod vision and rules
 - [Forge 1.21](https://docs.minecraftforge.net/en/1.21.x/gettingstarted/)
 - [JEI](https://github.com/mezz/JustEnoughItems/wiki)
